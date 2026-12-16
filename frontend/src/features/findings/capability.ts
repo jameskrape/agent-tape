@@ -21,7 +21,7 @@ export function recordsFindings(run: { kind: string }): boolean {
 /** The one place the findings documentation link lives; the app has no in-app docs route,
  * so the empty state opens the repository docs in a new tab. */
 export const FINDINGS_DOC_URL =
-  "https://github.com/jameskbb/agent-tape/blob/main/docs/integrations/claude-code.md";
+  "https://github.com/jameskrape/agent-tape/blob/main/docs/integrations/claude-code.md";
 
 function descriptorFor(run: Run, adapters: AdapterDetails[] | undefined): AdapterDetails | null {
   if (!run.adapter_type || !adapters) return null;

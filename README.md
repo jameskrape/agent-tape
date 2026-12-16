@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jameskbb/agent-tape/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/jameskbb/agent-tape/ci.yml?branch=main&style=for-the-badge&label=CI&logo=githubactions&logoColor=white"></a>
-  <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/jameskbb/agent-tape?style=for-the-badge&label=License&color=blue"></a>
+  <a href="https://github.com/jameskrape/agent-tape/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/jameskrape/agent-tape/ci.yml?branch=main&style=for-the-badge&label=CI&logo=githubactions&logoColor=white"></a>
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/jameskrape/agent-tape?style=for-the-badge&label=License&color=blue"></a>
   <a href="#quick-start"><img alt="Python" src="https://img.shields.io/badge/Python-3.12%2B-3776AB?style=for-the-badge&logo=python&logoColor=white"></a>
   <a href="#quick-start"><img alt="Node.js" src="https://img.shields.io/badge/Node.js-22.22%2B-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white"></a>
   <a href="#quick-start"><img alt="Platform" src="https://img.shields.io/badge/Platform-Linux%20%7C%20macOS%20%7C%20WSL2-FCC624?style=for-the-badge&logo=linux&logoColor=black"></a>
@@ -226,7 +226,7 @@ Needs `make`, Python 3.12+, [uv](https://docs.astral.sh/uv/), Node 22.22+ with p
 build the UI from source; there is no prebuilt package), and git. Linux, macOS, or WSL2.
 
 ```bash
-git clone https://github.com/jameskbb/agent-tape.git
+git clone https://github.com/jameskrape/agent-tape.git
 cd agent-tape
 make setup      # install dependencies, create ~/.agenttape and its database
 make build      # build the web UI into the Python package

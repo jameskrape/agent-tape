@@ -3,7 +3,7 @@ name = "agenttape"
 version = "0.1.0"
 description = "Local-first control plane, flight recorder, scheduler, and orchestrator for AI coding agents"
 authors = [
-    { name = "James", email = "125927975+jameskbb@users.noreply.github.com" }
+    { name = "James", email = "125927975+jameskrape@users.noreply.github.com" }
 ]
 requires-python = ">=3.12"
 dependencies = [
